@@ -29,7 +29,7 @@ setup.sh is the initial run which initializes and installs everything
 restart.sh restarts the upload server, sql and apache after I restart my computer
 > Repo locations
 - web user "www-data"
-- web MATLAB instance: /var/www/MATLAB
+- web MATLAB instance: /var/www/MATLAB/R2018a/*
 - cellfie core code: /var/www/MATLAB/lib/MetTasks
 from https://github.com/bkellman/cellfie
 - cobratoolbox: /var/www/MATLAB/lib/cobratoolbox
