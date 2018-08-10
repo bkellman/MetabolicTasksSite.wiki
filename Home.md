@@ -31,6 +31,9 @@ restart.sh restarts the upload server, sql and apache after I restart my compute
 - web user "www-data"
 - web MATLAB instance: /var/www/MATLAB
 - cellfie core code: /var/www/MATLAB/lib/MetTasks
+from https://github.com/bkellman/cellfie
+- cobratoolbox: /var/www/MATLAB/lib/cobratoolbox
+from https://github.com/opencobra/cobratoolbox
 - website directory: /var/www/cellfie-site/
 - dev website: /var/www/cellfie-dev/
 - note that the .env object is different between the website and dev site to avoid supervisor/worker conflicts
